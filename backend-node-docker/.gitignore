@@ -5,3 +5,5 @@ npm-debug.log
 dist
 build
 *.log
+
+/src/generated/prisma

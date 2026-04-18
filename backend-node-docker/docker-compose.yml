@@ -23,15 +23,15 @@ services:
       - mysql
 
   backend:
-    build: ./backend-node-docker
+    build: .
     ports:
       - "3000:3000"
     depends_on:
       - mysql
-    environment:
-      - .env
+    env_file:
+      - .env.prod
     volumes:
-      - ./backend-node-docker:/usr/src/app
+      - ./:/usr/src/app
 
 volumes:
   mysql_data:
